@@ -1,0 +1,26 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /*Заменен ' ' на '_'*/
+5          data Hello_World;
+6          	msg = "Hello, World!";
+7          run;
+
+NOTE: The data set WORK.HELLO_WORLD has 1 observations and 1 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+8
+9          /*Заменен ' ' на '_' + добавлен 'noobs', чтобы не отображать столбец с номерами строк*/
+10         proc print data = Hello_World noobs;
+11         run;
+
+NOTE: There were 1 observations read from the data set WORK.HELLO_WORLD.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

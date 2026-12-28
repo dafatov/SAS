@@ -1,0 +1,27 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data people;
+5          infile datalines dlm='' dsd missover;
+6          length Id 8 First_Name $12 Last_Name $20 Phone_Number $11;
+7          input Id First_Name Last_Name Phone_Number;
+8          datalines;
+16         ;
+17
+
+NOTE: The data set WORK.PEOPLE has 7 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+18         proc print data = people noobs;
+19         run;
+
+NOTE: There were 7 observations read from the data set WORK.PEOPLE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
