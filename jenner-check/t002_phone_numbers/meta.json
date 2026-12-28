@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_phone_numbers",
+  "source_file": "_PhoneNumbers.sas",
+  "source_blob_sha": "9406035f339d34257b041145013a0f36490498fa",
+  "source_commit": "c40beca5aa673c6f9f83cd3c616f2bf135c1644d",
+  "notes": "datalines read with DSD/MISSOVER and Cyrillic names; script copied unchanged"
+}

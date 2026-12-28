@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_hello_world",
+  "source_file": "_HelloWorld.sas",
+  "source_blob_sha": "39e30e8c9da679eac1bbd641f6b1e26e5d572023",
+  "source_commit": "c40beca5aa673c6f9f83cd3c616f2bf135c1644d",
+  "notes": "Hello World DATA step plus PROC PRINT NOOBS; script copied unchanged"
+}
